@@ -1,0 +1,23 @@
+# 编译产物
+*.o
+*.ko
+*.mod.c
+*.mod
+*.symvers
+*.order
+modules.order
+Module.symvers
+
+# 应用编译产物
+imx6ull_camera_project/app/ov5640_capture
+
+# 采集输出
+*.yuv
+*.jpg
+*.ppm
+*.png
+
+# 编辑器
+*.swp
+*.swo
+*~
